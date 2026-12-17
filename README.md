@@ -1,6 +1,6 @@
-# Amisor.github.io
+# ivanaschz.github.io
 
-This is the source of my personal website, **<https://amisor.github.io>**.
+This is the source of my personal website, **<https://ivanaschz.github.io>**.
 
 I'm Ivana Sánchez Olivares, a bioinformatician with a background in applied mathematics and data science. On the site you'll find my career path, my publication, and a selection of projects, each linked to its code or write-up.
 
